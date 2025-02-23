@@ -56,7 +56,7 @@ Welcome to the weiwen789.github.io wiki!
     - 学习R语言基础&绘图课程
 - Week13-16
     - 学习Python
-    - 尝试阅读**《Bioinformatics Data Skills》**推荐章节
+    - 尝试阅读《Bioinformatics Data Skills》推荐章节
 ## PART 2&3 Basic Analysis & NGS Data Analyses  
   根据课程进度提前预习和学习相应模块  
 ## PART 4 Machine Learning & AI  
