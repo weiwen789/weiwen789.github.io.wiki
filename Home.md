@@ -43,4 +43,21 @@ Welcome to the weiwen789.github.io wiki!
 1. Information  
 2. Analysis  
 3. Modeling  
-4. Question
+4. Question  
+  
+# 学习计划  
+  每周上课前（周四下午/周五上午）**预习slides & videoes**  
+## PART 1 Programming Skills  
+- Week1-3  
+    - 学习《鸟哥的Linux私房菜》推荐章节
+    - 学习Linux相关教学视频
+- Week4-12
+    - 学习 Quick R
+    - 学习R语言基础&绘图课程
+- Week13-16
+    - 学习Python
+    - 尝试阅读**《Bioinformatics Data Skills》**推荐章节
+## PART 2&3 Basic Analysis & NGS Data Analyses  
+  根据课程进度提前预习和学习相应模块  
+## PART 4 Machine Learning & AI  
+- Week 11-15：学习机器学习部分的optional material
